@@ -6,7 +6,7 @@ It speaks the menus and what is around you, and leads you with sound: to your ne
 
 ## Download
 
-**[Download Hogwarts Access (zip, 15 MB)](https://github.com/witcher-access/hogwarts-access/releases/latest/download/HogwartsAccess.zip)**
+**[Download Hogwarts Access (zip, 15 MB)](https://github.com/hogwarts-access/hogwarts-access/releases/latest/download/HogwartsAccess.zip)**
 
 This link always gives the newest version.
 
