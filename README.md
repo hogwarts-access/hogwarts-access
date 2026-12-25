@@ -17,7 +17,7 @@ You need:
 - Hogwarts Legacy from Steam, in English, on Windows. The mod does not contain the game.
 - Headphones. The sounds tell you where things are.
 
-This is the first version, so you may meet faults. Please report them from the game, so that they can be fixed.
+This mod is new, so you may meet faults. Please report them from the game, so that they can be fixed.
 
 ## How to install
 
