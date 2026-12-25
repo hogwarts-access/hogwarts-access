@@ -6,7 +6,7 @@ It speaks the menus and what is around you, and leads you with sound: to your ne
 
 ## Download
 
-**[Download Hogwarts Access (zip, 15 MB)](https://github.com/hogwarts-access/hogwarts-access/releases/latest/download/HogwartsAccess.zip)**
+**[Download Hogwarts Access (zip, 34 MB)](https://github.com/hogwarts-access/hogwarts-access/releases/latest/download/HogwartsAccess.zip)**
 
 This link always gives the newest version.
 
@@ -48,16 +48,20 @@ If the mod does not speak at all, close the game, run HogwartsAccessSetup and ty
 
 ## Your privacy
 
-Nothing is sent unless you say yes to that question, for that one report. A report holds your words, the mod's last three logs and your settings. Your Windows user name is taken out. It goes to private storage that only the mod's maker can read, and is deleted after 90 days. The mod sends nothing else.
+Nothing is sent unless you say yes to that question, for that one report. A report holds your words, the mod's last three logs and your settings. Your Windows user name is taken out. It goes to private storage that only the mod's maker can read, and is deleted after 90 days.
+
+When the game starts, the mod asks this page for the number of the newest version. GitHub sees your internet address then, as with every web page. Nothing about you, your PC or your game is sent. You can switch it off in the mod menu, under Reading: Look for a new version of the mod. The mod sends nothing else.
 
 ## Update or remove
 
-To update, download the new zip and install it the same way. Your settings are kept. The mod does not look for updates by itself.
+From version 0.9.7 the mod updates itself. It tells you when a new version is out. Open the mod menu with F7, choose Update the mod, then the row that begins with Get version. It downloads while you play, and installs when you close the game. A voice says when it is done. Your settings are kept.
+
+If you have version 0.9.5 or older, download the new zip once more and install it the same way as the first time.
 
 To remove it, close the game, run HogwartsAccessSetup and type 2.
 
 ## Credits
 
-By Agon Klinaku, built with Claude. The mod uses Lua, Prism and the SADIE II database of the University of York. Their licences are in the download.
+By Agon Klinaku, built with Claude. The mod uses Lua, Prism and the SADIE II database of the University of York. The scene descriptions are recorded with Kokoro, a free speech model by hexgrad. Their licences are in the download.
 
 This is a free fan project. It is not made or approved by Warner Bros. Games, Avalanche Software or Portkey Games. Hogwarts Legacy and its names belong to their owners.
