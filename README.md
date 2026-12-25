@@ -17,10 +17,7 @@ You need:
 - Hogwarts Legacy from Steam, in English, on Windows. The mod does not contain the game.
 - Headphones. The sounds tell you where things are.
 
-It is a first version, so expect faults:
-
-- Its maker has played some hours of it by ear. A test program has played all 43 main quests, often with help in the fights. No blind player is known to have played the whole game with it yet.
-- Not tried yet: JAWS, a PlayStation controller, about twenty-five side quests, and any PC but its maker's.
+This is the first version, so you may meet faults. Please report them from the game, so that they can be fixed.
 
 ## How to install
 
