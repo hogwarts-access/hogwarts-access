@@ -14,8 +14,10 @@ This link always gives the newest version.
 
 You need:
 
-- Hogwarts Legacy from Steam, in English, on Windows. The mod does not contain the game.
+- Hogwarts Legacy for PC, in English, on Windows. The mod does not contain the game.
 - Headphones. The sounds tell you where things are.
+
+The mod was made and tested with the game from **Steam**. Setup also finds the game from the **Epic Games Store** and the **Xbox app**. Those two are new and have not been tried in the real game yet. If you have one of them, please try it and [tell us whether the mod speaks](https://github.com/hogwarts-access/hogwarts-access/issues).
 
 This mod is new, so you may meet faults. Please report them from the game, so that they can be fixed.
 
@@ -25,7 +27,7 @@ This mod is new, so you may meet faults. Please report them from the game, so th
 2. Unpack the whole zip file into a folder of its own.
 3. Open that folder and run HogwartsAccessSetup.
 4. Windows may say it protected your PC, because the program is new and not signed. Choose More info, then Run anyway.
-5. A window with plain text opens, which your screen reader can read. It asks whether the game's folder is right. Type y, then press Enter.
+5. A window with plain text opens, which your screen reader can read. It says which store's game it found, and asks whether the folder is right. Type y, then press Enter.
 6. Type 1, then press Enter, to install. Answer its question with y. When it is done, type 6 and press Enter to close it.
 7. Put on your headphones and start the game as you normally do. After a few seconds you hear "Hogwarts Access". The menus speak after about half a minute.
 
@@ -44,7 +46,7 @@ The full guide is the file Guide in the folder. It opens in your web browser and
 
 In the game, open the mod menu with F7. The top item is Report a problem. Type what went wrong and press Enter. The report is saved on your desktop, and then the mod asks whether to send it.
 
-If the mod does not speak at all, close the game, run HogwartsAccessSetup and type 3 to hear what is wrong.
+If the mod does not speak at all, close the game, run HogwartsAccessSetup and type 3 to hear what is wrong. Type 4 to make a report on your desktop.
 
 ## Your privacy
 
